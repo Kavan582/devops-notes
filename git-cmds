@@ -1,0 +1,75 @@
+
+Daily workflow
+01
+git clone
+Download repository to local machine
+02
+git status
+Check changes before committing
+03
+git add
+Stage files — Dockerfile, YAML, Terraform
+04
+git commit
+Save a version snapshot
+05
+git pull
+Get latest updates before push
+06
+git push
+Upload changes — triggers CI/CD
+Branch management
+07
+git branch
+View all branches
+08
+git branch <name>
+Create a new branch
+09
+git checkout <name>
+Switch to an existing branch
+10
+git checkout -b <name>
+Create and switch in one step
+11
+git merge
+Merge branches — e.g. dev → main
+12
+git rebase
+Rewrite history for cleaner commits
+Debug & troubleshooting
+13
+git log
+View full commit history
+14
+git diff
+Compare changes between states
+15
+git show <id>
+Inspect a specific commit
+16
+git blame <file>
+See who last changed each line
+Rollback & recovery
+17
+git reset
+Undo commits — use carefully
+18
+git revert
+Safe rollback via a new commit
+19
+git stash
+Temporarily shelve work in progress
+20
+git stash pop
+Restore the last stashed work
+Advanced usage
+21
+git fetch
+Download changes without auto-merging
+22
+git cherry-pick
+Apply one specific commit to a branch
+23
+git reflog
+Recover commits that seem lost
